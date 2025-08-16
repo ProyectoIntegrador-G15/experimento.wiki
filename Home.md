@@ -1,5 +1,14 @@
 # Grupo 15 - Proyecto Integrador 1
 
+## Integrantes
+
+| Nombre                 | Email                          |
+| ---------------------- | ------------------------------ |
+| Héctor Oswaldo Franco  | h.franco@uniandes.edu.co       |
+| Manuel Felipe Bejarano | mf.bejaranob1@uniandes.edu.co  |
+| Juan Sebastián Vargas  | js.vargasq1@uniandes.edu.co    |
+| María Camila Martínez  | mc.martinezm12@uniandes.edu.co |
+
 # Contenido
 
 ## Semana 1
@@ -10,4 +19,4 @@
 ### Documento de alcance (EDT)
 ### Hoja de trabajo
 ### Documento de estrategia de pruebas
-### Visión de arquitctura
+### Visión de arquitectura
