@@ -45,7 +45,7 @@
         4.4.2 Ejecución de pruebas Sprint 3
 
 5. Despliegue
-    5.1 Configuración de entornos
+    5.1 Configuración de entorno productivo
     5.2 Plan de despliegue
 
 6. Cierre del proyecto
