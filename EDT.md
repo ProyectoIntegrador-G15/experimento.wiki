@@ -1,7 +1,5 @@
 # EDT
-
-
-![EDT](https://github.com/user-attachments/assets/c12a2fcf-b6b1-4770-937d-8c934f9ef3b0)
+![EDT](https://github.com/user-attachments/assets/27da9a3e-44e3-420c-8650-798ac3c4872a)
 
 ## EDT en formato tabular
 ```
