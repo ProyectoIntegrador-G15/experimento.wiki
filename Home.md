@@ -12,8 +12,8 @@
 # Contenido
 
 ## Semana 1
-### Acta de constitución
-### Backlog
+### [Acta de constitución](https://drive.google.com/file/d/1PnYu3iilpY6lYd6NzbaGEN1l_X2NtIqx/view?usp=drive_link)
+### [Backlog](https://github.com/users/JSVargasQ/projects/3)
 
 ## Semana 2
 ### Documento de alcance (EDT)
