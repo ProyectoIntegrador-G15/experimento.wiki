@@ -29,25 +29,27 @@ Se utilizará el módulo `@angular/localize`, la solución nativa de Angular par
 
 ---
 
-## Framework para el Componente Móvil: Flutter
+## Framework para el Componente Móvil: Ionic
 
-Para la construcción del componente móvil se ha seleccionado Flutter. Esta elección se fundamenta en su capacidad para crear aplicaciones nativas multiplataforma (iOS y Android) a partir de una única base de código, lo cual reduce drásticamente los costos y tiempos de desarrollo.
+Para la construcción del componente móvil se ha seleccionado **Ionic**. Esta elección se fundamenta en su capacidad para crear aplicaciones multiplataforma de alta calidad (iOS, Android y Web) a partir de una única base de código, utilizando tecnologías web estándar como HTML, CSS y JavaScript. Esto reduce drásticamente los costos y tiempos de desarrollo.
 
-Otras ventajas clave de Flutter incluyen:
+Otras ventajas clave de Ionic incluyen:
 
-* Permite a los desarrolladores ver los cambios en el código reflejados en la aplicación casi instantáneamente, agilizando la creación de interfaces y la corrección de errores.
-* Ofrece un completo catálogo de widgets personalizables que aseguran una interfaz de usuario atractiva y consistente en ambas plataformas.
-* El código se compila directamente a código máquina, lo que garantiza un rendimiento fluido y rápido, cercano al de una aplicación nativa.
+**Recarga en Vivo (Live Reload):** Permite a los desarrolladores ver los cambios en el código reflejados en la aplicación casi instantáneamente en un navegador o dispositivo, agilizando la creación de interfaces y la corrección de errores.
+**Componentes de UI Adaptables:** Ofrece un completo catálogo de componentes de interfaz de usuario (UI) pre-construidos que se adaptan automáticamente a las guías de estilo de cada plataforma (iOS y Android), asegurando una experiencia de usuario nativa y consistente.
+**Rendimiento Cercano al Nativo:** Al ejecutarse dentro de un contenedor nativo como Capacitor, las aplicaciones de Ionic pueden acceder a las funcionalidades nativas del dispositivo, logrando un rendimiento fluido y rápido para la mayoría de las aplicaciones.
 
-### Herramientas de Testing para Flutter
+### Herramientas de Testing para Ionic
 
-Flutter proporciona un ecosistema de pruebas integrado y completo:
-* Unit Tests: Para probar métodos, funciones o clases individuales sin dependencias externas.
-* Widget Tests: Para verificar que los widgets de la UI se renderizan y responden a interacciones correctamente en un entorno de prueba.
-* Integration Tests: Para probar flujos completos de la aplicación en un dispositivo real o emulador, asegurando que todas las partes funcionen juntas como se espera.
+Ionic, al basarse en tecnologías web, se beneficia de un ecosistema de pruebas maduro y robusto:
+
+**Unit Tests:** Se utilizan herramientas como **Jest** o **Karma** para probar la lógica de negocio, servicios o componentes individuales de forma aislada.  
+**Component Tests:** Frameworks como **Cypress** o **Playwright** permiten montar y probar componentes de la interfaz de usuario para verificar que se renderizan y responden a interacciones correctamente en un entorno controlado.  
+**End-to-End (E2E) Tests:** Herramientas como **Cypress** o **Appium** se usan para probar flujos completos de la aplicación en un dispositivo real o emulador, asegurando que todas las partes funcionen juntas como se espera.  
 
 ### Herramienta de Internacionalización (i18n)
-Flutter ya cuenta con un paquete oficial que permite la implementación de internacionalización, permitiendo el uso de una herramienta oficial con documentación, robusta y flexible.
+
+El ecosistema de Ionic ofrece librerías populares y bien documentadas para la internacionalización, como **`ngx-translate`** (para proyectos con Angular) o **`react-i18next`** (para proyectos con React), que permiten una implementación robusta y flexible para adaptar la aplicación a múltiples idiomas y regiones.
 
 ---
 
