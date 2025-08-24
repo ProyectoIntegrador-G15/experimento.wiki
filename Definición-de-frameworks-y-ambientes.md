@@ -47,11 +47,7 @@ Flutter proporciona un ecosistema de pruebas integrado y completo:
 * Integration Tests: Para probar flujos completos de la aplicación en un dispositivo real o emulador, asegurando que todas las partes funcionen juntas como se espera.
 
 ### Herramienta de Internacionalización (i18n)
-
-Se gestionará la internacionalización utilizando el paquete oficial `intl` junto con `flutter_localizations`. Esta combinación permite:
-* Definir mensajes y formatos de fecha/número específicos para cada idioma.
-* Generar automáticamente el código necesario para las traducciones a partir de archivos `.arb`.
-* Integrar fácilmente nuevos idiomas en la aplicación.
+Flutter ya cuenta con un paquete oficial que permite la implementación de internacionalización, permitiendo el uso de una herramienta oficial con documentación, robusta y flexible.
 
 ---
 
