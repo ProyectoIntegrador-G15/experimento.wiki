@@ -23,4 +23,4 @@
 
 ## Semana 3
 ### [Definición de frameworks y ambientes](Definición-de-frameworks-y-ambientes)
-### [Cálculo de velocidad por semana](Calculo-velocidad-semana)
+### [Cálculo de velocidad por semana](Calculo-de-velocidad-por-semana)
