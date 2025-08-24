@@ -37,18 +37,18 @@ La estimación de 9.5 horas se obtiene de la suma de todas las actividades técn
 | 1 | Crear ítem en el sidebar | 0.5 |
 | 2 | Crear tabla en la base de datos | 1.0 |
 | 3 | Crear formulario para el producto | 2.5 |
-| 4 | Crear servicio backend para agregar producto | 2.5 |
+| 4 | Crear servicio backend para agregar producto | 2.0 |
 | 5 | Realizar pruebas unitarias | 1.0 |
 | 6 | Realizar pruebas funcionales | 1.0 |
 | 7 | Documentar funcionalidad | 1.0 |
-| **Total** | | **9.5 Horas** |
+| **Total** | | **9 Horas** |
 
 A partir de esta base, podemos calcular un promedio de horas por punto:
 
 ```
 Promedio Horas / Punto  
-9.5 Horas / 3 Puntos  
-≈ 3.17 Horas por Punto
+9 Horas / 3 Puntos  
+≈ 3 Horas por Punto
 ```
 
 ---
@@ -60,8 +60,8 @@ La **velocidad** es la cantidad de Puntos de Historia (*Story Points*) que el eq
 Para determinar la velocidad final por semana, dividimos la capacidad total del equipo entre el costo en horas de un solo punto de historia. Solo consideramos el número entero del resultado, ya que únicamente podemos comprometernos a completar historias enteras.
 
 ```
-48 Horas ÷ (9.5 Horas / 3 Puntos)
-= 15.1578 Puntos
+(48 Horas - 2 Horas clase) ÷ (9 Horas / 3 Puntos)
+= 15.3333 Puntos
 ≈ 15 Puntos
 ```
 
