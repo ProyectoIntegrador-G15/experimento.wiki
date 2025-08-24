@@ -69,7 +69,7 @@ Para determinar la velocidad final por semana, dividimos la capacidad total del 
 | --- | --- |
 | Velocidad por semana | 15 Puntos |
 
-Esta velocidad de **15 puntos** es el objetivo que el equipo se compromete a entregar durante el sprint, utilizando su capacidad de **48 horas**.
+Esta velocidad de **15 puntos** es el objetivo que el equipo se compromete a entregar durante una semana, utilizando su capacidad de **48 horas**.
 
 ---
 
@@ -78,4 +78,4 @@ Esta velocidad de **15 puntos** es el objetivo que el equipo se compromete a ent
 | Concepto | Valor Total |
 | --- | --- |
 | **Total Horas Asignadas** | 48 horas |
-| **Velocidad del Sprint** | **15 Puntos de Historia** |
+| **Velocidad por semana** | **15 Puntos de Historia** |
