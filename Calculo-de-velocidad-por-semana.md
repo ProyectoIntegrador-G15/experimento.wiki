@@ -30,7 +30,7 @@ La capacidad total del equipo para una semana es de **48 horas**.
 
 ### Desglose de la Historia de Usuario Base
 
-La estimación de 9.5 horas se obtiene de la suma de todas las actividades técnicas necesarias para completar la historia "Crear un producto individualmente":
+La estimación de 9 horas se obtiene de la suma de todas las actividades técnicas necesarias para completar la historia "Crear un producto individualmente":
 
 | ID | Actividad | Horas Estimadas |
 | --- | --- | --- |
