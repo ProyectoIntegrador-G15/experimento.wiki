@@ -63,3 +63,21 @@ Para garantizar la fiabilidad y el rendimiento de los servicios desplegados en G
 
 * Postman: Se empleará para las pruebas de API y servicios web. Nos permitirá crear y ejecutar colecciones de pruebas para validar el correcto funcionamiento de los endpoints.
 * JMeter: Será la herramienta seleccionada para la ejecución de pruebas de rendimiento. Con JMeter realizaremos pruebas de carga para medir el comportamiento del sistema bajo una concurrencia de usuarios esperada y pruebas de estrés para identificar el punto de quiebre de la aplicación y asegurar su resiliencia.
+
+
+### Flexibilidad de la Plataforma Cloud
+
+Aunque hemos estandarizado el desarrollo del backend con NestJS para mantener la coherencia y aprovechar las habilidades del equipo, es importante destacar que nuestra elección de **Google Cloud Platform (GCP)** nos proporciona una gran flexibilidad tecnológica. Servicios como Cloud Run, App Engine o Google Kubernetes Engine son agnósticos al lenguaje, lo que nos permitiría desarrollar microservicios en otros lenguajes (como Python) si un caso de uso particular lo requiriera.
+
+---
+
+## Framework para el Backend: NestJS
+
+Para el desarrollo del backend, se ha seleccionado **NestJS**, un framework progresivo de Node.js para construir aplicaciones del lado del servidor eficientes, escalables y fiables. Su elección se alinea estratégicamente con nuestra selección de Angular para el frontend.
+
+Las principales ventajas que aporta NestJS al proyecto son:
+
+* **Sinergia con Angular:** NestJS está fuertemente inspirado en la arquitectura de Angular (módulos, proveedores, controladores) y utiliza **TypeScript** por defecto.
+* **Arquitectura Estructurada:** Impone una estructura de proyecto organizada y modular, lo que simplifica la colaboración, el mantenimiento y la escalabilidad de la aplicación a medida que crece en complejidad.
+* **Ecosistema Extensible:** Se integra de forma nativa con las herramientas más populares del ecosistema de Node.js (como Express o Fastify) y facilita la incorporación de bases de datos, sistemas de autenticación y otras tecnologías a través de sus módulos dedicados.
+* **Alta Testabilidad:** Su arquitectura, basada en Inyección de Dependencias, hace que el código sea inherentemente fácil de probar, permitiendo la creación de pruebas unitarias y de integración robustas.
