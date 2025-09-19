@@ -40,15 +40,15 @@ La estimación de 9 horas se obtiene de la suma de todas las actividades técnic
 | 4 | Crear servicio backend para agregar producto | 2.0 |
 | 5 | Realizar pruebas unitarias | 1.0 |
 | 6 | Realizar pruebas funcionales | 1.0 |
-| 7 | Documentar funcionalidad | 1.0 |
-| **Total** | | **9 Horas** |
+| 7 | Documentar funcionalidad | 0.5 |
+| **Total** | | **8.5 Horas** |
 
 A partir de esta base, podemos calcular un promedio de horas por punto:
 
 ```
 Promedio Horas / Punto  
-9 Horas / 3 Puntos  
-≈ 3 Horas por Punto
+8.5 Horas / 3 Puntos  
+≈ 2.833 Horas por Punto
 ```
 
 ---
@@ -60,16 +60,16 @@ La **velocidad** es la cantidad de Puntos de Historia (*Story Points*) que el eq
 Para determinar la velocidad final por semana, dividimos la capacidad total del equipo entre el costo en horas de un solo punto de historia. Solo consideramos el número entero del resultado, ya que únicamente podemos comprometernos a completar historias enteras.
 
 ```
-(48 Horas - 2 Horas reuniones) ÷ (9 Horas / 3 Puntos)
-= 15.3333 Puntos
-≈ 15 Puntos
+(48 Horas - 2 Horas reuniones) ÷ (8.5 Horas / 3 Puntos)
+= 16.3352 Puntos
+≈ 16 Puntos
 ```
 
 | Métrica | Valor |
 | --- | --- |
-| Velocidad por semana | 15 Puntos |
+| Velocidad por semana | 16 Puntos |
 
-Esta velocidad de **15 puntos** es el objetivo que el equipo se compromete a entregar durante una semana, utilizando su capacidad de **48 horas**.
+Esta velocidad de **16 puntos** es el objetivo que el equipo se compromete a entregar durante una semana, utilizando su capacidad de **48 horas**.
 
 ---
 
@@ -78,4 +78,4 @@ Esta velocidad de **15 puntos** es el objetivo que el equipo se compromete a ent
 | Concepto | Valor Total |
 | --- | --- |
 | **Total Horas Asignadas** | 48 horas |
-| **Velocidad por semana** | **15 Puntos de Historia** |
+| **Velocidad por semana** | **16 Puntos de Historia** |
