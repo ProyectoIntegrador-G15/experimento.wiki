@@ -60,7 +60,7 @@ La **velocidad** es la cantidad de Puntos de Historia (*Story Points*) que el eq
 Para determinar la velocidad final por semana, dividimos la capacidad total del equipo entre el costo en horas de un solo punto de historia. Solo consideramos el número entero del resultado, ya que únicamente podemos comprometernos a completar historias enteras.
 
 ```
-(48 Horas - 2 Horas reuniones) ÷ (8.5 Horas / 3 Puntos)
+(48 Horas - 2 Horas otras actividades) ÷ (8.5 Horas / 3 Puntos)
 = 16.3352 Puntos
 ≈ 16 Puntos
 ```
