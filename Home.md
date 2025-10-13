@@ -1,4 +1,4 @@
-# Grupo 15 - Proyecto Integrador 1
+# Grupo 15 - Proyecto Integrador 2
 
 ## Integrantes
 
@@ -9,7 +9,7 @@
 | Juan Sebastián Vargas  | js.vargasq1@uniandes.edu.co    |
 | María Camila Martínez  | mc.martinezm12@uniandes.edu.co |
 
-# Contenido
+# Contenido [Proyecto Integrador 1]
 
 ## Semana 1
 ### [Acta de constitución](https://drive.google.com/file/d/1PnYu3iilpY6lYd6NzbaGEN1l_X2NtIqx/view?usp=drive_link)
